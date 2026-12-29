@@ -17,5 +17,6 @@
     "replay_browser": [
       "coui://ui/mods/com.pa.quitch.copy-replay-id/replay_browser/lobby_id.js"
     ]
-  }
+  },
+  "dependencies": ["com.pa.quitch.mod-changelogs"]
 }
